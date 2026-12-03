@@ -1,3 +1,5 @@
+# Kod testów wygenerowany przez asystenta AI (Claude, Anthropic) w rozmowie z autorem pracy.
+# Autor przejrzał testy i uruchomił je.
 import hashlib
 
 import pytest

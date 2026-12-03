@@ -1,4 +1,6 @@
 #!/bin/sh
+# Kod wygenerowany przez asystenta AI (Claude, Anthropic) w rozmowie z autorem pracy.
+# Autor określił wymagania, a kod przejrzał, w razie potrzeby zmodyfikował, przetestował i uruchomił.
 
 HOST_IP=10.0.2.2
 LOG=/tmp/bench.log

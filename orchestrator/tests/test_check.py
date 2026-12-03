@@ -1,3 +1,5 @@
+# Kod testów wygenerowany przez asystenta AI (Claude, Anthropic) w rozmowie z autorem pracy.
+# Autor przejrzał testy i uruchomił je.
 from orchestrator import cli
 from orchestrator.check import missing_combinations, run_check
 from orchestrator.config import load_config

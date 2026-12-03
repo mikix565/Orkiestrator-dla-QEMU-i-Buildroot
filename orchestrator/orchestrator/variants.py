@@ -1,3 +1,5 @@
+# Kod wygenerowany przez asystenta AI (Claude, Anthropic) w rozmowie z autorem pracy.
+# Autor określił wymagania, a kod przejrzał, w razie potrzeby zmodyfikował, przetestował i uruchomił.
 import hashlib
 from pathlib import Path
 
