@@ -1,0 +1,277 @@
+{
+  "experiment_id": "20261202-005251",
+  "started_at": "2026-12-02T00:52:51",
+  "host": {
+    "system": "Linux",
+    "kernel": "6.18.65-1-lts",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Core(TM) i5-8600K CPU @ 3.60GHz",
+    "cpu_count": 6,
+    "mem_total_kb": 16307048,
+    "cpu_governor": "powersave",
+    "kvm_available": true
+  },
+  "software": {
+    "python": "3.14.10",
+    "qemu": "QEMU emulator version 11.1.3",
+    "buildroot": "2025.02.18",
+    "git_commit": "5634f35f2e4601c90dff3af761f8e08b766e1b66",
+    "git_dirty": false
+  },
+  "experiment": {
+    "repetitions": 10,
+    "warmup_runs": 1,
+    "smp": 2,
+    "mem_mb": 512,
+    "kvm": true,
+    "timeout_s": 120,
+    "port": 1234,
+    "seed": 42,
+    "cpu_affinity": "",
+    "max_idle_busy_pct": 10
+  },
+  "factors": [
+    "libc",
+    "opt",
+    "kernel"
+  ],
+  "scenarios": [
+    {
+      "name": "cpu",
+      "test": "cpu",
+      "options": [
+        [
+          "cpu-max-prime",
+          "20000"
+        ]
+      ],
+      "threads": null
+    },
+    {
+      "name": "mem",
+      "test": "memory",
+      "options": [
+        [
+          "memory-block-size",
+          "64M"
+        ],
+        [
+          "memory-scope",
+          "local"
+        ],
+        [
+          "memory-total-size",
+          "100T"
+        ],
+        [
+          "time",
+          "10"
+        ]
+      ],
+      "threads": null
+    },
+    {
+      "name": "mem_read",
+      "test": "memory",
+      "options": [
+        [
+          "memory-block-size",
+          "64M"
+        ],
+        [
+          "memory-oper",
+          "read"
+        ],
+        [
+          "memory-scope",
+          "local"
+        ],
+        [
+          "memory-total-size",
+          "100T"
+        ],
+        [
+          "time",
+          "10"
+        ]
+      ],
+      "threads": null
+    },
+    {
+      "name": "cpu_1t",
+      "test": "cpu",
+      "options": [
+        [
+          "cpu-max-prime",
+          "20000"
+        ]
+      ],
+      "threads": 1
+    }
+  ],
+  "variants": [
+    {
+      "name": "base",
+      "label": "glibc, O2, default",
+      "defconfig": null,
+      "defconfig_sha256": "42de58a9debb2c1e814847dc1e7bc811df318d392292f60649f336cdebb40e00",
+      "libc": "glibc",
+      "factors": {
+        "libc": "glibc",
+        "opt": "O2",
+        "kernel": "default"
+      }
+    },
+    {
+      "name": "base_tiny",
+      "label": "glibc, O2, tiny",
+      "defconfig": null,
+      "defconfig_sha256": "9a38eccb9c33e79a62e913502025a83cc8100b2337608457db1c2d75ce9a1014",
+      "libc": "glibc",
+      "factors": {
+        "libc": "glibc",
+        "opt": "O2",
+        "kernel": "tiny"
+      }
+    }
+  ],
+  "plan": [
+    {
+      "variant": "base",
+      "phase": "warmup",
+      "index": 1,
+      "order": 1
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "warmup",
+      "index": 1,
+      "order": 2
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 1,
+      "order": 3
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 1,
+      "order": 4
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 2,
+      "order": 5
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 2,
+      "order": 6
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 3,
+      "order": 7
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 3,
+      "order": 8
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 4,
+      "order": 9
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 4,
+      "order": 10
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 5,
+      "order": 11
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 5,
+      "order": 12
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 6,
+      "order": 13
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 6,
+      "order": 14
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 7,
+      "order": 15
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 7,
+      "order": 16
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 8,
+      "order": 17
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 8,
+      "order": 18
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 9,
+      "order": 19
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 9,
+      "order": 20
+    },
+    {
+      "variant": "base_tiny",
+      "phase": "measure",
+      "index": 10,
+      "order": 21
+    },
+    {
+      "variant": "base",
+      "phase": "measure",
+      "index": 10,
+      "order": 22
+    }
+  ],
+  "finished_at": "2026-12-02T01:09:08",
+  "completed": true,
+  "status_counts": {
+    "ok": 22
+  }
+}

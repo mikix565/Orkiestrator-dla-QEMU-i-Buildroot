@@ -1,0 +1,144 @@
+=== META threads=2 boot_uptime=0.64 ===
+MemTotal:         498516 kB
+MemAvailable:     475572 kB
+=== SCENARIO cpu cpu ===
+sysbench 1.0.20 (using system LuaJIT 2.1.1736781742)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   853.57
+
+General statistics:
+    total time:                          10.0023s
+    total number of events:              8539
+
+Latency (ms):
+         min:                                    2.34
+         avg:                                    2.34
+         max:                                    2.66
+         95th percentile:                        2.35
+         sum:                                20001.94
+
+Threads fairness:
+    events (avg/stddev):           4269.5000/1.50
+    execution time (avg/stddev):   10.0010/0.00
+
+=== SCENARIO mem memory ===
+sysbench 1.0.20 (using system LuaJIT 2.1.1736781742)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 65536KiB
+  total size: 104857600MiB
+  operation: write
+  scope: local
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 3140 (  313.86 per second)
+
+200960.00 MiB transferred (20086.90 MiB/sec)
+
+
+General statistics:
+    total time:                          10.0030s
+    total number of events:              3140
+
+Latency (ms):
+         min:                                    5.58
+         avg:                                    6.37
+         max:                                    7.59
+         95th percentile:                        6.43
+         sum:                                20000.51
+
+Threads fairness:
+    events (avg/stddev):           1570.0000/0.00
+    execution time (avg/stddev):   10.0003/0.00
+
+=== SCENARIO mem_read memory ===
+sysbench 1.0.20 (using system LuaJIT 2.1.1736781742)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 65536KiB
+  total size: 104857600MiB
+  operation: read
+  scope: local
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 4251 (  424.96 per second)
+
+272064.00 MiB transferred (27197.51 MiB/sec)
+
+
+General statistics:
+    total time:                          10.0016s
+    total number of events:              4251
+
+Latency (ms):
+         min:                                    4.53
+         avg:                                    4.70
+         max:                                    5.01
+         95th percentile:                        4.82
+         sum:                                19999.80
+
+Threads fairness:
+    events (avg/stddev):           2125.5000/7.50
+    execution time (avg/stddev):   9.9999/0.00
+
+=== SCENARIO cpu_1t cpu ===
+sysbench 1.0.20 (using system LuaJIT 2.1.1736781742)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   426.93
+
+General statistics:
+    total time:                          10.0002s
+    total number of events:              4270
+
+Latency (ms):
+         min:                                    2.34
+         avg:                                    2.34
+         max:                                    2.35
+         95th percentile:                        2.35
+         sum:                                 9999.33
+
+Threads fairness:
+    events (avg/stddev):           4270.0000/0.00
+    execution time (avg/stddev):   9.9993/0.00
+
+=== END ===

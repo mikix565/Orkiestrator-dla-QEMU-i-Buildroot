@@ -44,7 +44,9 @@ Sprawdzenie instalacji (testy z atrapami, bez QEMU i Buildroota):
 
 Repozytorium zawiera surowe dane dwóch kampanii, każda z 12 wariantami po 10 powtórzeń (120 przebiegów pomiarowych i 12 rozgrzewkowych):
 
-- 20261117-071832: kampania główna, której wyniki opisano w pracy; wszystkie warianty zbudowano przed nią od zera (czasy budowy w orchestrator/results/builds.csv),
+- 20261202-011541: kampania główna, której wyniki opisano w pracy, wykonana przy stałej częstotliwości procesora hosta (3,6 GHz, bez trybu turbo),
+- 20261202-005251: pomiar kontrolny przy tej samej stałej częstotliwości procesora hosta,
+- 20261117-071832: wcześniejsza kampania bez ustalonej częstotliwości procesora hosta; wszystkie warianty zbudowano przed nią od zera (czasy budowy w orchestrator/results/builds.csv),
 - 20261027-212235: wcześniejsza kampania z tym samym zestawem wariantów i scenariuszy, użyta do porównania powtarzalności wyników.
 
 Po instalacji:
